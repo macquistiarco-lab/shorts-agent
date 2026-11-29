@@ -24,3 +24,4 @@
 - 2026-11-28 | roaring_kitty | $53,000 Into $48 Million With a Dying Stock (programmato 29/11 18:00) | rise
 - 2026-11-28 | blockbuster | They Could Have Bought Netflix for $50 Million (programmato 30/11 14:00) | fall
 - 2026-11-29 | ackman_covid | $27 Million Became $2.6 Billion in 30 Days (programmato 30/11 18:00) | rise
+- 2026-11-29 | enron | $74 Billion Gone. The Profits Were Fake. (programmato 01/12 14:00) | fall

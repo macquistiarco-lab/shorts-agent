@@ -1,34 +1,99 @@
 {
  "slug": "enron",
- "title": "America's 7th Biggest Company Was a Lie #shorts",
- "description": "In 2001, Enron was one of the most admired companies in America. Within weeks it was bankrupt, and its stock went from about $90 to almost nothing.\nHidden debt, fake profits, and the fall of a giant.\nFollow for more stories of money that vanished overnight.",
- "hashtags": ["finance", "money", "enron", "stockmarket", "business", "scandal"],
- "hook_text": "FROM $90 A SHARE\nTO ALMOST NOTHING",
- "highlight_words": ["NINETY", "DOLLARS", "SEVENTH", "BILLION", "TWENTY THOUSAND", "SIXTY-THREE"],
- "first_comment": "Who failed worse here: the executives, or the auditors who signed off on it? 👇",
+ "title": "$74 Billion Gone. The Profits Were Fake. #shorts",
+ "description": "Enron was the seventh biggest company in America. In about a year, its stock went from ninety dollars to pennies, and shareholders lost about seventy-four billion dollars.\nFollow for more fortunes made and lost.",
+ "hashtags": [
+  "finance",
+  "money",
+  "enron",
+  "fraud",
+  "wallstreet",
+  "business"
+ ],
+ "hook_text": "$74 BILLION\nGONE IN A YEAR",
+ "highlight_words": [
+  "SEVENTY-FOUR BILLION",
+  "NINETY DOLLARS",
+  "FAKE",
+  "PENNIES"
+ ],
+ "first_comment": "Who should have caught it first: the auditors, the banks, or the investors? 👇",
  "images": [
-  {"prompt": "Cinematic photo-realistic gleaming glass corporate skyscraper in Houston at night, lit windows, wet street reflections, dramatic low angle, film grain, vertical composition, no text, no logos"},
-  {"prompt": "Cinematic silhouettes of executives in suits applauding on a stage under bright spotlights, confetti in the air, dark audience, film grain, vertical composition, no readable text, no logos"},
-  {"prompt": "Cinematic close-up of hands sliding stacks of documents into a hidden drawer behind a bookcase, dim desk lamp, noir mood, film grain, vertical composition, no readable text, no logos"},
-  {"prompt": "Cinematic photo-realistic giant iceberg in dark water at night, small visible tip lit by moonlight, massive hidden mass below the surface, ominous mood, film grain, vertical composition, no text"},
-  {"prompt": "Cinematic photo-realistic paper shredder overflowing with shredded documents in a dark office at night, red emergency light, film grain, vertical composition, no readable text, no logos"},
-  {"prompt": "Cinematic stock market screen showing a single red line falling vertically to zero, dark trading room, red glow, film grain, vertical composition, no readable text, no logos"},
-  {"prompt": "Cinematic photo-realistic office workers seen from behind carrying cardboard boxes out of a glass tower lobby at dusk, somber mood, film grain, vertical composition, no faces, no text, no logos"},
-  {"prompt": "Cinematic photo-realistic empty courtroom with wooden benches and a judge's bench lit by a cold beam of light, somber mood, film grain, vertical composition, no text, no logos"}
+  {
+   "prompt": "Cinematic photo-realistic glass skyscraper in Houston at night with most office lights going dark, ominous sky, film grain, vertical composition, no readable text, no logos, no signs"
+  },
+  {
+   "prompt": "Cinematic photo-realistic stack of glossy financial reports on a boardroom table with a single cracked crystal award beside it, dramatic low light, film grain, vertical composition, no readable text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic Texas oil and gas pipelines and power lines at golden hour, vast and powerful, film grain, vertical composition, no readable text, no logos, no signs"
+  },
+  {
+   "prompt": "Cinematic photo-realistic luxury corporate lobby with marble floor and a huge chandelier, executives seen from behind in silhouette, film grain, vertical composition, no readable text, no logos, no signs"
+  },
+  {
+   "prompt": "Cinematic photo-realistic trading screen glowing with a tall green chart at its peak in a dark office, film grain, vertical composition, no readable text, no logos, no signs"
+  },
+  {
+   "prompt": "Cinematic photo-realistic maze of hundreds of empty filing boxes and folders in a dim basement archive, hidden secrets mood, film grain, vertical composition, no readable text, no logos, no labels"
+  },
+  {
+   "prompt": "Cinematic photo-realistic stock chart line plunging deep red on a large screen in a dark empty room, film grain, vertical composition, no readable text, no logos, no signs"
+  },
+  {
+   "prompt": "Cinematic photo-realistic paper shredder overflowing with shredded paper strips piled on an office floor at night, desk lamp light, film grain, vertical composition, no readable text, no logos"
+  }
  ],
  "lines": [
-  {"text": "In two thousand, Enron was the seventh biggest company in America.", "img": 0, "sfx": "none"},
-  {"text": "A year later, it was gone.", "img": 0, "sfx": "impact"},
-  {"text": "Magazines called it the most innovative company in the country, six years in a row.", "img": 1, "sfx": "none"},
-  {"text": "Its stock hit about ninety dollars a share.", "img": 1, "sfx": "tick"},
-  {"text": "But the profits were not what they seemed.", "img": 2, "sfx": "impact"},
-  {"text": "Billions in debt were hidden inside secret side companies, off the books.", "img": 3, "sfx": "none"},
-  {"text": "In October two thousand and one, the truth started to leak out.", "img": 4, "sfx": "riser"},
-  {"text": "Its auditors were shredding documents.", "img": 4, "sfx": "none"},
-  {"text": "The stock collapsed to less than one dollar.", "img": 5, "sfx": "impact"},
-  {"text": "In December, Enron filed for bankruptcy, the largest in American history at the time.", "img": 5, "sfx": "none"},
-  {"text": "About twenty thousand people lost their jobs. Many lost their savings too.", "img": 6, "sfx": "none"},
-  {"text": "Its top executives were convicted, and its auditor, Arthur Andersen, collapsed with it.", "img": 7, "sfx": "impact"},
-  {"text": "Follow for more stories of money that vanished overnight.", "img": 0, "sfx": "none"}
+  {
+   "text": "Seventy-four billion dollars vanished in about a year.",
+   "img": 0,
+   "sfx": "impact"
+  },
+  {
+   "text": "And the profits behind it were never real.",
+   "img": 1,
+   "sfx": "none"
+  },
+  {
+   "text": "Enron was a Texas energy giant, the seventh biggest company in America.",
+   "img": 2,
+   "sfx": "none"
+  },
+  {
+   "text": "In August two thousand, its stock hit ninety dollars.",
+   "img": 4,
+   "sfx": "tick"
+  },
+  {
+   "text": "The secret? Hundreds of side companies that hid billions in debt.",
+   "img": 5,
+   "sfx": "none"
+  },
+  {
+   "text": "In October two thousand one, the truth started leaking out.",
+   "img": 6,
+   "sfx": "riser"
+  },
+  {
+   "text": "Its auditors shredded tons of documents.",
+   "img": 7,
+   "sfx": "none"
+  },
+  {
+   "text": "By December, Enron was bankrupt, and its stock was worth pennies.",
+   "img": 6,
+   "sfx": "impact"
+  },
+  {
+   "text": "Seventy-four billion dollars, gone, built on profits that never existed.",
+   "img": 0,
+   "sfx": "tick"
+  },
+  {
+   "text": "Follow for more fortunes made and lost.",
+   "img": 0,
+   "sfx": "none"
+  }
  ]
 }
