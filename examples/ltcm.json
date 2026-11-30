@@ -1,33 +1,99 @@
 {
  "slug": "ltcm",
  "title": "Two Nobel Winners Lost $4.6 Billion in 4 Months #shorts",
- "description": "In 1998, a hedge fund run by Wall Street legends and two Nobel Prize winners lost $4.6 billion in less than four months, and the Federal Reserve had to step in.\nThe story of Long-Term Capital Management.\nFollow for more stories of money that vanished overnight.",
- "hashtags": ["finance", "money", "wallstreet", "hedgefund", "ltcm", "investing"],
- "hook_text": "TWO NOBEL WINNERS\nLOST $4.6 BILLION",
- "highlight_words": ["NOBEL", "BILLION", "FOUR", "FORTY", "TWENTY-FIVE", "THREE POINT SIX", "FOURTEEN"],
- "first_comment": "If two Nobel winners couldn't beat the market with all that math, can anyone? 👇",
+ "description": "In nineteen ninety-eight, Long-Term Capital Management, a hedge fund with two Nobel Prize winners among its partners, lost about four point six billion dollars in less than four months. The Federal Reserve had to organize a rescue.\nFollow for more fortunes made and lost.",
+ "hashtags": [
+  "finance",
+  "money",
+  "hedgefund",
+  "wallstreet",
+  "crash",
+  "investing"
+ ],
+ "hook_text": "$4.6 BILLION\nLOST IN 4 MONTHS",
+ "highlight_words": [
+  "FOUR POINT SIX BILLION",
+  "NOBEL",
+  "ONE HUNDRED BILLION",
+  "FOURTEEN BANKS"
+ ],
+ "first_comment": "If geniuses with perfect math can blow up, can anyone really beat the market? 👇",
  "images": [
-  {"prompt": "Cinematic photo-realistic glass hedge fund office in Greenwich Connecticut at dusk, quiet trees, one lit floor, cold blue tones, film grain, vertical composition, no text, no logos"},
-  {"prompt": "Cinematic close-up of a gold medal lying on a dark wooden desk next to pages of handwritten mathematical equations, single desk lamp, film grain, vertical composition, no readable text, no logos"},
-  {"prompt": "Cinematic photo-realistic tower of hundred-dollar bills stacked impossibly high on a thin glass table, about to tip over, dark room, dramatic gold light, film grain, vertical composition, no text"},
-  {"prompt": "Cinematic silhouette of a man in a suit standing in front of a wall of glowing trading screens with green rising charts at night, film grain, vertical composition, no readable text, no logos"},
-  {"prompt": "Cinematic photo-realistic snowy Moscow street at night in the 1990s, a long queue of people outside a closed bank, cold light, tense mood, film grain, vertical composition, no readable text, no logos"},
-  {"prompt": "Cinematic dark trading room, all screens flashing red with collapsing charts, papers on the floor, empty chairs, dramatic red lighting, film grain, vertical composition, no readable text, no logos"},
-  {"prompt": "Cinematic photo-realistic grand marble boardroom at night, a long table with fourteen empty leather chairs, documents and pens laid out, cold spotlight, film grain, vertical composition, no readable text, no logos"},
-  {"prompt": "Cinematic photo-realistic empty hedge fund office at dawn, monitors switched off, a single coffee cup left on a desk, dust in the light beams, somber mood, film grain, vertical composition, no text"}
+  {
+   "prompt": "Cinematic photo-realistic chalkboard covered in blurred abstract equations in a dark university hall, a single gold medal on the desk, dramatic light, film grain, vertical composition, no readable text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic glowing computer monitors showing smooth blue curves in a dark office at night, cold mood, film grain, vertical composition, no readable text, no logos, no signs"
+  },
+  {
+   "prompt": "Cinematic photo-realistic elegant glass office building in Greenwich Connecticut surrounded by trees at dusk, film grain, vertical composition, no readable text, no logos, no signs"
+  },
+  {
+   "prompt": "Cinematic photo-realistic champagne glasses and a rising green chart on a screen in a luxury office, golden light, film grain, vertical composition, no readable text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic towering stacks of cash on a teetering table about to fall, dark room, dramatic light, film grain, vertical composition, no text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic Moscow skyline at night under a stormy sky, ominous mood, film grain, vertical composition, no readable text, no logos, no signs"
+  },
+  {
+   "prompt": "Cinematic photo-realistic trading floor with screens glowing deep red and silhouetted traders holding their heads, film grain, vertical composition, no readable text, no logos, no signs"
+  },
+  {
+   "prompt": "Cinematic photo-realistic long boardroom table at night with fourteen empty leather chairs and scattered papers, tense mood, film grain, vertical composition, no readable text, no logos"
+  }
  ],
  "lines": [
-  {"text": "In nineteen ninety-eight, two Nobel Prize winners lost four point six billion dollars in less than four months.", "img": 0, "sfx": "none"},
-  {"text": "And they almost took Wall Street down with them.", "img": 0, "sfx": "impact"},
-  {"text": "The fund was called Long-Term Capital Management.", "img": 1, "sfx": "none"},
-  {"text": "Its partners included two economists who had just won the Nobel Prize.", "img": 1, "sfx": "none"},
-  {"text": "Their math found tiny gaps between prices. So they borrowed huge sums to make them pay.", "img": 2, "sfx": "none"},
-  {"text": "For every dollar they had, they bet about twenty-five.", "img": 2, "sfx": "tick"},
-  {"text": "At first, it worked. Investors made around forty percent a year.", "img": 3, "sfx": "none"},
-  {"text": "Then, in August nineteen ninety-eight, Russia stopped paying its debts.", "img": 4, "sfx": "riser"},
-  {"text": "Markets panicked, and every bet moved the wrong way at once.", "img": 5, "sfx": "impact"},
-  {"text": "If it collapsed, the shock could hit banks around the world.", "img": 6, "sfx": "none"},
-  {"text": "So the Fed gathered fourteen banks in one room. They put in three point six billion dollars.", "img": 6, "sfx": "impact"},
-  {"text": "Follow for more stories of money that vanished overnight.", "img": 7, "sfx": "none"}
+  {
+   "text": "Two Nobel Prize winners lost four point six billion dollars in under four months.",
+   "img": 0,
+   "sfx": "impact"
+  },
+  {
+   "text": "Their math said it was impossible.",
+   "img": 1,
+   "sfx": "none"
+  },
+  {
+   "text": "Long-Term Capital Management was a hedge fund run by Wall Street stars.",
+   "img": 2,
+   "sfx": "none"
+  },
+  {
+   "text": "For years, it made around forty percent a year.",
+   "img": 3,
+   "sfx": "tick"
+  },
+  {
+   "text": "So it borrowed huge amounts, over one hundred billion dollars.",
+   "img": 4,
+   "sfx": "none"
+  },
+  {
+   "text": "Then, in August nineteen ninety-eight, Russia stopped paying its debts.",
+   "img": 5,
+   "sfx": "riser"
+  },
+  {
+   "text": "Markets panicked, and every bet went wrong at once.",
+   "img": 6,
+   "sfx": "impact"
+  },
+  {
+   "text": "The Federal Reserve gathered fourteen banks to rescue it.",
+   "img": 7,
+   "sfx": "none"
+  },
+  {
+   "text": "Four point six billion dollars, lost by geniuses who thought it couldn't happen.",
+   "img": 0,
+   "sfx": "tick"
+  },
+  {
+   "text": "Follow for more fortunes made and lost.",
+   "img": 0,
+   "sfx": "none"
+  }
  ]
 }

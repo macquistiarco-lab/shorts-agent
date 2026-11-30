@@ -26,3 +26,4 @@
 - 2026-11-29 | ackman_covid | $27 Million Became $2.6 Billion in 30 Days (programmato 30/11 18:00) | rise
 - 2026-11-29 | enron | $74 Billion Gone. The Profits Were Fake. (programmato 01/12 14:00) | fall
 - 2026-11-30 | flappy_bird | His Phone Game Made $50,000 a Day. He Deleted It. (programmato 01/12 18:00) | rise
+- 2026-11-30 | ltcm | Two Nobel Winners Lost $4.6 Billion in 4 Months (programmato 02/12 14:00) | fall
