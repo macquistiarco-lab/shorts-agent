@@ -28,3 +28,4 @@
 - 2026-11-30 | flappy_bird | His Phone Game Made $50,000 a Day. He Deleted It. (programmato 01/12 18:00) | rise
 - 2026-11-30 | ltcm | Two Nobel Winners Lost $4.6 Billion in 4 Months (programmato 02/12 14:00) | fall
 - 2026-12-01 | oculus | A 21-Year-Old Sold His Garage Invention for $2 Billion (programmato 02/12 18:00) | rise
+- 2026-12-01 | luckin | A $12 Billion Coffee Chain With Fake Sales (programmato 03/12 14:00) | fall
