@@ -1,0 +1,31 @@
+{
+ "slug": "juicero",
+ "title": "$120 Million Juicer Beaten by Two Hands #shorts",
+ "description": "Juicero raised about one hundred twenty million dollars for a Wi-Fi connected juice press. In April twenty seventeen, reporters showed its juice packs could be squeezed by hand. A few months later the company shut down.\nFollow for more fortunes made and lost.",
+ "hashtags": ["finance", "money", "startup", "siliconvalley", "fail", "business"],
+ "hook_text": "$120 MILLION JUICER\nBEATEN BY HANDS",
+ "highlight_words": ["ONE HUNDRED TWENTY MILLION", "SEVEN HUNDRED", "BARE HANDS", "SHUT DOWN"],
+ "first_comment": "Would you have paid seven hundred dollars for a juicer? 👇",
+ "images": [
+  {"prompt": "Cinematic photo-realistic sleek white high-tech kitchen juice press machine on a marble counter surrounded by stacks of cash, dramatic light, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic close-up of two hands squeezing a sealed plastic pouch of green juice over a glass, juice pouring out, dark kitchen, film grain, vertical composition, no readable text, no logos, no labels"},
+  {"prompt": "Cinematic photo-realistic modern Silicon Valley startup office with glass walls and plants at dusk, empty, film grain, vertical composition, no readable text, no logos, no signs"},
+  {"prompt": "Cinematic photo-realistic luxury product launch stage with a single white machine on a pedestal under a spotlight, audience seen from behind, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic sealed clear plastic pouches of chopped colorful fruit and vegetables arranged on a white counter, film grain, vertical composition, no readable text, no logos, no labels"},
+  {"prompt": "Cinematic photo-realistic venture capital boardroom with leather chairs and a long glass table at night, city lights behind, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic newsroom desk at night with a glass of green juice next to a squeezed empty pouch and a camera, film grain, vertical composition, no readable text, no logos, no labels"},
+  {"prompt": "Cinematic photo-realistic abandoned startup office with dusty white juice machines stacked in boxes and lights off, film grain, vertical composition, no readable text, no logos, no signs"}
+ ],
+ "lines": [
+  {"text": "Investors put one hundred twenty million dollars into a juice machine.", "img": 0, "sfx": "impact"},
+  {"text": "Then someone squeezed the juice out by hand.", "img": 1, "sfx": "none"},
+  {"text": "Juicero was a Silicon Valley startup with a Wi-Fi connected juicer.", "img": 2, "sfx": "none"},
+  {"text": "It launched in twenty sixteen for seven hundred dollars.", "img": 3, "sfx": "tick"},
+  {"text": "You loaded a sealed bag of chopped fruit, and the machine pressed it.", "img": 4, "sfx": "none"},
+  {"text": "Big names in tech backed it, including Google's investment arm.", "img": 5, "sfx": "none"},
+  {"text": "In April twenty seventeen, reporters squeezed the bags with their bare hands. Almost the same juice, even faster.", "img": 6, "sfx": "riser"},
+  {"text": "A few months later, Juicero shut down.", "img": 7, "sfx": "impact"},
+  {"text": "One hundred twenty million dollars, beaten by two hands.", "img": 1, "sfx": "tick"},
+  {"text": "Follow for more fortunes made and lost.", "img": 0, "sfx": "none"}
+ ]
+}
