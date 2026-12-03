@@ -32,3 +32,4 @@
 - 2026-12-02 | google_check | A $100,000 Check to a Company That Didn't Exist (programmato 03/12 18:00) | rise
 - 2026-12-02 | juicero | $120 Million Juicer Beaten by Two Hands (programmato 04/12 14:00) | fall
 - 2026-12-03 | pet_rock | He Got Rich Selling Ordinary Rocks (programmato 04/12 18:00) | rise
+- 2026-12-03 | kodak | A $30 Billion Company Killed by Its Own Invention (programmato 05/12 14:00) | fall

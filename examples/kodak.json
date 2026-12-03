@@ -1,0 +1,31 @@
+{
+ "slug": "kodak",
+ "title": "A $30 Billion Company Killed by Its Own Invention #shorts",
+ "description": "In nineteen seventy-five, a Kodak engineer built the first digital camera. Kodak kept betting on film, and in January twenty twelve the company, once worth about thirty billion dollars, filed for bankruptcy.\nFollow for more fortunes made and lost.",
+ "hashtags": ["finance", "money", "kodak", "business", "innovation", "history"],
+ "hook_text": "$30 BILLION COMPANY\nKILLED BY ITS OWN IDEA",
+ "highlight_words": ["THIRTY BILLION", "FIRST DIGITAL CAMERA", "TWENTY-THREE SECONDS", "BANKRUPTCY"],
+ "first_comment": "Which company today is making the same mistake? 👇",
+ "images": [
+  {"prompt": "Cinematic photo-realistic old film camera lying broken on the floor of an empty dark corporate lobby, dust in a beam of light, film grain, vertical composition, no readable text, no logos, no signs"},
+  {"prompt": "Cinematic photo-realistic towering corporate headquarters building at golden hour in nineteen nineties style, film grain, vertical composition, no readable text, no logos, no signs"},
+  {"prompt": "Cinematic photo-realistic nineteen seventies engineering lab bench with a bulky homemade electronic camera prototype, wires and circuit boards, warm light, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic close-up of a vintage cassette tape recorder connected by cables to a boxy camera prototype, lab light, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic nineteen seventies executive boardroom with leather chairs and cigar smoke, executives seen from behind, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic factory production line with thousands of yellow film canisters moving on conveyor belts, film grain, vertical composition, no readable text, no logos, no labels"},
+  {"prompt": "Cinematic photo-realistic crowd at a concert seen from behind holding up glowing smartphones taking photos, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic abandoned film processing factory with empty dusty machines and broken windows, film grain, vertical composition, no readable text, no logos, no signs"}
+ ],
+ "lines": [
+  {"text": "A thirty billion dollar company was killed by its own invention.", "img": 0, "sfx": "impact"},
+  {"text": "And it saw it coming decades early.", "img": 1, "sfx": "none"},
+  {"text": "In nineteen seventy-five, a young Kodak engineer built the first digital camera.", "img": 2, "sfx": "none"},
+  {"text": "It weighed about eight pounds, and took twenty-three seconds to save one photo.", "img": 3, "sfx": "tick"},
+  {"text": "Kodak's bosses were not impressed. They made their fortune selling film.", "img": 4, "sfx": "none"},
+  {"text": "So Kodak kept betting on film, and sold billions of rolls.", "img": 5, "sfx": "none"},
+  {"text": "Then digital cameras and smartphones took over the world.", "img": 6, "sfx": "riser"},
+  {"text": "In January twenty twelve, Kodak filed for bankruptcy.", "img": 7, "sfx": "impact"},
+  {"text": "Thirty billion dollars, killed by the camera it invented.", "img": 0, "sfx": "tick"},
+  {"text": "Follow for more fortunes made and lost.", "img": 0, "sfx": "none"}
+ ]
+}
