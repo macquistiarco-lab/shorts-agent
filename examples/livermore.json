@@ -1,0 +1,31 @@
+{
+ "slug": "livermore",
+ "title": "He Made $100 Million While America Crashed #shorts",
+ "description": "In October nineteen twenty-nine, as the stock market collapsed, trader Jesse Livermore had bet against it. He is reported to have made about one hundred million dollars, billions in today's money.\nFollow for more fortunes made and lost.",
+ "hashtags": ["finance", "money", "stockmarket", "trading", "history", "crash"],
+ "hook_text": "$100 MILLION\nFROM THE 1929 CRASH",
+ "highlight_words": ["ONE HUNDRED MILLION", "NINETEEN TWENTY-NINE", "AGAINST THE MARKET", "BILLIONS"],
+ "first_comment": "Would you have had the nerve to bet against everyone in 1929? 👇",
+ "images": [
+  {"prompt": "Cinematic photo-realistic nineteen twenties Wall Street at night in heavy rain, a lone man in a fedora seen from behind holding a briefcase, film grain, sepia tones, vertical composition, no readable text, no logos, no signs"},
+  {"prompt": "Cinematic photo-realistic crowd of men in nineteen twenties suits and hats gathered outside a stock exchange building, seen from behind, panic mood, black and white film grain, vertical composition, no readable text, no signs"},
+  {"prompt": "Cinematic photo-realistic early nineteen hundreds stock quote office with a chalkboard of blurred figures and a ticker tape machine, warm gaslight, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic roaring twenties champagne party with jazz band and dancers seen from behind, golden light, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic nineteen twenties private office at night, a man in a suit seen from behind at a window studying ticker tape, desk lamp, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic mountain of torn ticker tape on the floor of a nineteen twenties trading room, chaos, black and white film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic closed bank doors in nineteen twenty-nine with a long line of worried people in coats seen from behind, overcast, film grain, vertical composition, no readable text, no signs"},
+  {"prompt": "Cinematic photo-realistic vintage bank vault filled with stacks of old dollar bills and gold bars, dramatic light, film grain, vertical composition, no readable text, no logos"}
+ ],
+ "lines": [
+  {"text": "While America lost everything, one man made one hundred million dollars.", "img": 0, "sfx": "impact"},
+  {"text": "In the crash of nineteen twenty-nine.", "img": 1, "sfx": "none"},
+  {"text": "Jesse Livermore started trading as a teenager in small Boston stock shops.", "img": 2, "sfx": "none"},
+  {"text": "By the late twenties, stocks felt unstoppable. Everyone was buying.", "img": 3, "sfx": "none"},
+  {"text": "Livermore saw the warning signs, and quietly bet against the market.", "img": 4, "sfx": "tick"},
+  {"text": "In October nineteen twenty-nine, the market collapsed.", "img": 5, "sfx": "riser"},
+  {"text": "Banks failed, fortunes vanished, and his bets exploded in value.", "img": 6, "sfx": "impact"},
+  {"text": "He walked away with about one hundred million dollars. Billions today.", "img": 7, "sfx": "tick"},
+  {"text": "One hundred million dollars, made while everyone else lost.", "img": 0, "sfx": "tick"},
+  {"text": "Follow for more fortunes made and lost.", "img": 0, "sfx": "none"}
+ ]
+}

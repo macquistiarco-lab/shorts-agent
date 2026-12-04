@@ -33,3 +33,4 @@
 - 2026-12-02 | juicero | $120 Million Juicer Beaten by Two Hands (programmato 04/12 14:00) | fall
 - 2026-12-03 | pet_rock | He Got Rich Selling Ordinary Rocks (programmato 04/12 18:00) | rise
 - 2026-12-03 | kodak | A $30 Billion Company Killed by Its Own Invention (programmato 05/12 14:00) | fall
+- 2026-12-04 | livermore | He Made $100 Million While America Crashed (programmato 05/12 18:00) | rise
