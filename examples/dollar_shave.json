@@ -1,0 +1,31 @@
+{
+ "slug": "dollar_shave",
+ "title": "A $4,500 Video Became a $1 Billion Company #shorts",
+ "description": "In twenty twelve, Dollar Shave Club posted a funny launch video that cost about four thousand five hundred dollars. Twelve thousand orders came in two days, and in twenty sixteen Unilever bought the company for about one billion dollars.\nFollow for more fortunes made and lost.",
+ "hashtags": ["finance", "money", "startup", "marketing", "business", "entrepreneur"],
+ "hook_text": "$4,500 VIDEO\nBECAME $1 BILLION",
+ "highlight_words": ["FOUR THOUSAND FIVE HUNDRED", "TWELVE THOUSAND", "TWO DAYS", "ONE BILLION"],
+ "first_comment": "Could one video still build a billion dollar brand today? 👇",
+ "images": [
+  {"prompt": "Cinematic photo-realistic simple razor lying on a stack of cash next to an old video camera on a warehouse table, dramatic light, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic close-up of a plain disposable razor on a bathroom sink with water droplets, morning light, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic small cardboard subscription boxes being packed on a table in a modest startup office, film grain, vertical composition, no readable text, no logos, no labels"},
+  {"prompt": "Cinematic photo-realistic cluttered warehouse with shelves of boxes and a forklift, a small video crew seen from behind setting up a camera and lights, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic cheap handheld video camera on a tripod in a warehouse, single work light, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic laptop screen showing a blank white error page in a dark office at night, a coffee cup, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic glass skyscraper boardroom with a signed contract and a pen on the table, city view, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic huge distribution warehouse filled with thousands of small shipping boxes on conveyor belts, film grain, vertical composition, no readable text, no logos, no labels"}
+ ],
+ "lines": [
+  {"text": "A four thousand five hundred dollar video built a billion dollar company.", "img": 0, "sfx": "impact"},
+  {"text": "And it was about razors.", "img": 1, "sfx": "none"},
+  {"text": "In twenty twelve, Michael Dubin started selling cheap razors online, by monthly subscription.", "img": 2, "sfx": "none"},
+  {"text": "He had no big ad budget, so he shot one funny video in a warehouse.", "img": 3, "sfx": "none"},
+  {"text": "It cost about four thousand five hundred dollars.", "img": 4, "sfx": "tick"},
+  {"text": "The website crashed, and twelve thousand people ordered in two days.", "img": 5, "sfx": "riser"},
+  {"text": "Millions of members followed.", "img": 7, "sfx": "none"},
+  {"text": "In twenty sixteen, Unilever bought Dollar Shave Club for about one billion dollars.", "img": 6, "sfx": "impact"},
+  {"text": "Four thousand five hundred dollars, turned into a billion.", "img": 0, "sfx": "tick"},
+  {"text": "Follow for more fortunes made and lost.", "img": 0, "sfx": "none"}
+ ]
+}
