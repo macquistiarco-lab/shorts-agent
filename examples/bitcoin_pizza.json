@@ -1,0 +1,31 @@
+{
+ "slug": "bitcoin_pizza",
+ "title": "He Paid 10,000 Bitcoin for Two Pizzas #shorts",
+ "description": "On May twenty-second, twenty ten, programmer Laszlo Hanyecz paid ten thousand bitcoins, then about forty dollars, for two pizzas. At Bitcoin's later highs, those coins were worth hundreds of millions of dollars.\nFollow for more fortunes made and lost.",
+ "hashtags": ["finance", "money", "bitcoin", "crypto", "history", "investing"],
+ "hook_text": "10,000 BITCOIN\nFOR TWO PIZZAS",
+ "highlight_words": ["TEN THOUSAND BITCOINS", "TWO PIZZAS", "FORTY DOLLARS", "HUNDREDS OF MILLIONS"],
+ "first_comment": "Worst trade in history, or the deal that made Bitcoin real? 👇",
+ "images": [
+  {"prompt": "Cinematic photo-realistic two large pizzas in plain white boxes on a desk next to a glowing gold coin, dark room, dramatic light, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic mountain of shiny gold coins spilling across a dark table, dramatic light, film grain, vertical composition, no readable text, no logos, no symbols"},
+  {"prompt": "Cinematic photo-realistic old desktop computer with a glowing screen in a dim home office in two thousand ten, cables and energy drinks, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic close-up of hands typing on an old keyboard at night, monitor glow, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic delivery person seen from behind carrying two plain pizza boxes to a suburban front door at dusk, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic a few crumpled dollar bills next to an empty pizza box on a kitchen table, warm light, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic giant screen in a dark room showing a glowing green price line rocketing upward, film grain, vertical composition, no readable text, no logos, no numbers"},
+  {"prompt": "Cinematic photo-realistic single pizza slice on a plate surrounded by towering stacks of hundred dollar bills, dramatic light, film grain, vertical composition, no readable text, no logos"}
+ ],
+ "lines": [
+  {"text": "He paid ten thousand bitcoins for two pizzas.", "img": 0, "sfx": "impact"},
+  {"text": "Was it the worst trade in history?", "img": 1, "sfx": "none"},
+  {"text": "May twenty ten. Bitcoin was a strange new experiment, worth almost nothing.", "img": 2, "sfx": "none"},
+  {"text": "A programmer named Laszlo Hanyecz posted on a forum: who will sell me pizza for bitcoin?", "img": 3, "sfx": "none"},
+  {"text": "Four days later, someone took the deal and ordered him two large pizzas.", "img": 4, "sfx": "none"},
+  {"text": "Ten thousand bitcoins. Back then, about forty dollars.", "img": 5, "sfx": "tick"},
+  {"text": "Then Bitcoin exploded.", "img": 6, "sfx": "riser"},
+  {"text": "At its later highs, those coins were worth hundreds of millions of dollars.", "img": 7, "sfx": "impact"},
+  {"text": "Ten thousand bitcoins, gone on two pizzas.", "img": 0, "sfx": "tick"},
+  {"text": "Follow for more fortunes made and lost.", "img": 0, "sfx": "none"}
+ ]
+}

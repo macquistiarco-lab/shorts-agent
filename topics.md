@@ -36,3 +36,4 @@
 - 2026-12-04 | livermore | He Made $100 Million While America Crashed (programmato 05/12 18:00) | rise
 - 2026-12-04 | nokia | From $250 Billion to a $7 Billion Sale (programmato 06/12 14:00) | fall
 - 2026-12-05 | dollar_shave | A $4,500 Video Became a $1 Billion Company (programmato 06/12 18:00) | rise
+- 2026-12-05 | bitcoin_pizza | He Paid 10,000 Bitcoin for Two Pizzas (programmato 07/12 14:00) | fall
