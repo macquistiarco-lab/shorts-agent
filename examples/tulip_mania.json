@@ -1,0 +1,31 @@
+{
+ "slug": "tulip_mania",
+ "title": "One Flower Bulb Cost as Much as a House #shorts",
+ "description": "In sixteen thirties Holland, rare tulip bulbs sold for thousands of guilders, more than ten years of a craftsman's wages. In February sixteen thirty-seven, buyers vanished and prices collapsed.\nFollow for more fortunes made and lost.",
+ "hashtags": ["finance", "money", "history", "bubble", "investing", "crash"],
+ "hook_text": "ONE FLOWER BULB\n= ONE HOUSE",
+ "highlight_words": ["AS MUCH AS A HOUSE", "TEN YEARS", "SIXTEEN THIRTY-SEVEN", "WORTHLESS"],
+ "first_comment": "What's today's tulip bulb? 👇",
+ "images": [
+  {"prompt": "Cinematic photo-realistic single red and white striped tulip in a glass dome on a table, with a seventeenth century Dutch canal house visible through the window behind, golden light, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic wilted tulip lying on a dark wooden floor next to scattered old coins, dramatic shadows, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic seventeenth century Dutch city canal with tall narrow houses at golden hour, boats, film grain, vertical composition, no readable text, no signs"},
+  {"prompt": "Cinematic photo-realistic seventeenth century merchant's study with oil lamps, a vase of striped tulips and gold coins on a desk, oil painting lighting, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic crowded seventeenth century tavern with men in dark coats and wide hats seen from behind, trading papers over wooden tables, candlelight, film grain, vertical composition, no readable text"},
+  {"prompt": "Cinematic photo-realistic heap of gold coins and a single tulip bulb on an old wooden scale, candlelight, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic empty seventeenth century tavern at night with overturned chairs and scattered papers, a single candle, film grain, vertical composition, no readable text"},
+  {"prompt": "Cinematic photo-realistic field of dead brown tulips under a grey stormy sky in Holland, a windmill in the distance, film grain, vertical composition, no readable text, no signs"}
+ ],
+ "lines": [
+  {"text": "One flower bulb once cost as much as a house.", "img": 0, "sfx": "impact"},
+  {"text": "Then, in a matter of days, it became almost worthless.", "img": 1, "sfx": "none"},
+  {"text": "Holland, the sixteen thirties. Tulips were the ultimate luxury.", "img": 2, "sfx": "none"},
+  {"text": "Rare striped bulbs became status symbols for rich merchants.", "img": 3, "sfx": "none"},
+  {"text": "Soon, people traded contracts for bulbs still in the ground.", "img": 4, "sfx": "tick"},
+  {"text": "Prices kept climbing. Some bulbs sold for over ten years of a craftsman's wages.", "img": 5, "sfx": "riser"},
+  {"text": "In February sixteen thirty-seven, buyers suddenly stopped showing up.", "img": 6, "sfx": "impact"},
+  {"text": "Prices collapsed, and traders were left holding worthless promises.", "img": 7, "sfx": "none"},
+  {"text": "A house for one flower bulb, and then, nothing.", "img": 0, "sfx": "tick"},
+  {"text": "Follow for more fortunes made and lost.", "img": 0, "sfx": "none"}
+ ]
+}
