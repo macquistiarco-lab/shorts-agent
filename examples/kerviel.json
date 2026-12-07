@@ -1,0 +1,104 @@
+{
+ "slug": "kerviel",
+ "title": "One Trader Secretly Bet €50 Billion #shorts",
+ "description": "In January two thousand eight, Societe Generale discovered that junior trader Jerome Kerviel had built hidden positions worth about fifty billion euros, more than the whole bank was worth. Unwinding them in three days cost four point nine billion euros.\nFollow for more fortunes made and lost.",
+ "hashtags": [
+  "finance",
+  "money",
+  "trading",
+  "banking",
+  "stockmarket",
+  "crash"
+ ],
+ "hook_text": "ONE TRADER\n€50 BILLION BET",
+ "highlight_words": [
+  "FIFTY BILLION EUROS",
+  "THREE DAYS",
+  "FOUR POINT NINE BILLION",
+  "NOTHING AT ALL"
+ ],
+ "first_comment": "Rogue genius, or a bank that looked the other way? 👇",
+ "images": [
+  {
+   "prompt": "Cinematic photo-realistic lone young trader seen from behind at night in an empty trading floor, surrounded by glowing monitors with red and green charts, Paris skyline through the window, film grain, vertical composition, no readable text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic modern glass bank skyscraper tower at dusk in a business district, dramatic low angle, stormy sky, film grain, vertical composition, no readable text, no logos, no signs"
+  },
+  {
+   "prompt": "Cinematic photo-realistic La Defense business district in Paris at blue hour with glass towers and wet pavement, film grain, vertical composition, no readable text, no logos, no signs"
+  },
+  {
+   "prompt": "Cinematic photo-realistic close-up of hands typing on a keyboard in a dark trading room, monitor glow on the desk, coffee cup, film grain, vertical composition, no readable text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic stack of paper documents and a stamp on a desk under a desk lamp, shadows hiding most of the papers, film grain, vertical composition, no readable text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic flashing red warning light on a dark office ceiling above empty desks with monitors, film grain, vertical composition, no readable text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic large dark screen showing a single red line falling steeply from the top left corner to the bottom right corner, a crash with no recovery, ending at the very bottom, blurred office in background, film grain, vertical composition, no numbers, no readable text, no logos"
+  },
+  {
+   "prompt": "Cinematic photo-realistic empty trading floor at dawn with chairs pushed back and scattered papers, grey light through tall windows, film grain, vertical composition, no readable text, no logos"
+  }
+ ],
+ "lines": [
+  {
+   "text": "One junior trader secretly bet fifty billion euros.",
+   "img": 0,
+   "sfx": "impact"
+  },
+  {
+   "text": "More than his entire bank was worth.",
+   "img": 1,
+   "sfx": "none"
+  },
+  {
+   "text": "Paris, two thousand eight. Societe Generale, one of Europe's biggest banks.",
+   "img": 2,
+   "sfx": "none"
+  },
+  {
+   "text": "He was a junior trader. So what was in it for him?",
+   "img": 3,
+   "sfx": "none"
+  },
+  {
+   "text": "He hid giant bets on European stock markets behind fake trades.",
+   "img": 4,
+   "sfx": "tick"
+  },
+  {
+   "text": "Warning alerts went off dozens of times. Nobody stopped him.",
+   "img": 5,
+   "sfx": "riser"
+  },
+  {
+   "text": "In January, the bank found the bets and dumped them in three days.",
+   "img": 6,
+   "sfx": "impact"
+  },
+  {
+   "text": "The loss: four point nine billion euros.",
+   "img": 7,
+   "sfx": "none"
+  },
+  {
+   "text": "And what did he make for himself? Nothing at all.",
+   "img": 3,
+   "sfx": "none"
+  },
+  {
+   "text": "Fifty billion euros, bet by one man, for nothing.",
+   "img": 0,
+   "sfx": "tick"
+  },
+  {
+   "text": "Follow for more fortunes made and lost.",
+   "img": 0,
+   "sfx": "none"
+  }
+ ]
+}
