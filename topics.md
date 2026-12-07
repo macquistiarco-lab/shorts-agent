@@ -39,3 +39,4 @@
 - 2026-12-05 | bitcoin_pizza | He Paid 10,000 Bitcoin for Two Pizzas (programmato 07/12 14:00) | fall
 - 2026-12-06 | million_dollar_homepage | A Student Made $1 Million Selling Pixels (programmato 07/12 18:00) | rise
 - 2026-12-06 | tulip_mania | One Flower Bulb Cost as Much as a House (programmato 08/12 14:00) | fall
+- 2026-12-07 | linkexchange | A 2-Year-Old Startup Sold for $265 Million (programmato 08/12 18:00) | rise
