@@ -1,0 +1,32 @@
+{
+ "slug": "amaranth",
+ "title": "He Lost $6 Billion on the Gas in Your Stove #shorts",
+ "description": "In September two thousand six, hedge fund Amaranth Advisors lost about six point six billion dollars on natural gas bets made by its star trader, after a quiet hurricane season sent prices down. The fund collapsed within weeks.\nFollow for more fortunes made and lost.",
+ "hashtags": ["finance", "money", "trading", "hedgefund", "investing", "crash"],
+ "hook_text": "ONE TRADER\n-$6 BILLION",
+ "highlight_words": ["SIX BILLION DOLLARS", "HURRICANE KATRINA", "SIX POINT SIX BILLION", "NATURAL GAS"],
+ "first_comment": "Bad luck, or a bet that was always too big? 👇",
+ "images": [
+  {"prompt": "Cinematic photo-realistic lone trader seen from behind at night, head in hands, in front of glowing monitors with red falling charts, dark office, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic close-up of a blue gas stove flame burning in a dark kitchen, dramatic lighting, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic quiet wealthy suburban office building among autumn trees in Connecticut at dusk, film grain, vertical composition, no readable text, no logos, no signs"},
+  {"prompt": "Cinematic photo-realistic modern trading desk with many screens showing green rising charts, stacks of cash on the desk, warm light, no people, film grain, vertical composition, no numbers, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic satellite view of a giant hurricane spiral over the Gulf of Mexico, dramatic clouds, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic huge natural gas storage tanks and pipelines at an industrial plant at sunset, film grain, vertical composition, no readable text, no logos, no signs"},
+  {"prompt": "Cinematic photo-realistic calm blue sea under a clear sunny sky with no storms, empty beach, film grain, vertical composition, no people, no readable text"},
+  {"prompt": "Cinematic photo-realistic empty hedge fund office at dawn with chairs pushed back, dark monitors and moving boxes on desks, grey light, film grain, vertical composition, no people, no readable text, no logos"}
+ ],
+ "lines": [
+  {"text": "One trader lost six billion dollars in a single month.", "img": 0, "sfx": "impact"},
+  {"text": "And the bet was on something in your kitchen.", "img": 1, "sfx": "none"},
+  {"text": "Connecticut, two thousand six. A hedge fund called Amaranth.", "img": 2, "sfx": "none"},
+  {"text": "Its star trader, just thirty-two, had made it a fortune.", "img": 3, "sfx": "none"},
+  {"text": "In two thousand five, his bets paid off after Hurricane Katrina.", "img": 4, "sfx": "tick"},
+  {"text": "So he bet even bigger, sure that prices would spike again.", "img": 5, "sfx": "riser"},
+  {"text": "But no hurricanes came. Prices sank and his trades got stuck.", "img": 6, "sfx": "impact"},
+  {"text": "In September, the fund lost six point six billion.", "img": 7, "sfx": "none"},
+  {"text": "His bet? Natural gas. The stuff in your stove.", "img": 1, "sfx": "none"},
+  {"text": "Six billion dollars, gone on the gas in your stove.", "img": 0, "sfx": "tick"},
+  {"text": "Follow for more fortunes made and lost.", "img": 0, "sfx": "none"}
+ ]
+}
