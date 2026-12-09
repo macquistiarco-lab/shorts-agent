@@ -43,3 +43,4 @@
 - 2026-12-07 | kerviel | One Trader Secretly Bet €50 Billion (programmato 09/12 14:00) | fall
 - 2026-12-08 | beeple | A JPEG Sold for $69 Million (programmato 09/12 18:00) | rise
 - 2026-12-08 | amaranth | He Lost $6 Billion on the Gas in Your Stove (programmato 10/12 14:00) | fall
+- 2026-12-09 | tumblr | A 20-Year-Old's Side Project Sold for $1.1 Billion (programmato 10/12 18:00) | rise
