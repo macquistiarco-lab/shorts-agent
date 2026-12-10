@@ -45,3 +45,4 @@
 - 2026-12-08 | amaranth | He Lost $6 Billion on the Gas in Your Stove (programmato 10/12 14:00) | fall
 - 2026-12-09 | tumblr | A 20-Year-Old's Side Project Sold for $1.1 Billion (programmato 10/12 18:00) | rise
 - 2026-12-09 | ponzi | 50% Profit in 45 Days. His Name Became a Crime. (programmato 11/12 14:00) | fall
+- 2026-12-10 | thiel_facebook | $500,000 Into $1 Billion With One Bet (programmato 11/12 18:00) | rise

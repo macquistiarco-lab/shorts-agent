@@ -1,0 +1,31 @@
+{
+ "slug": "thiel_facebook",
+ "title": "$500,000 Into $1 Billion With One Bet #shorts",
+ "description": "In two thousand four, investor Peter Thiel put five hundred thousand dollars into a young Facebook for about ten percent of the company. After the twenty twelve IPO he sold most of his shares for more than one billion dollars.\nFollow for more fortunes made and lost.",
+ "hashtags": ["finance", "money", "investing", "startup", "business", "tech"],
+ "hook_text": "$500,000\n= $1 BILLION",
+ "highlight_words": ["FIVE HUNDRED THOUSAND", "ONE BILLION", "TEN PERCENT", "FACEBOOK"],
+ "first_comment": "Would you have written that check in two thousand four? 👇",
+ "images": [
+  {"prompt": "Cinematic photo-realistic small stack of hundred dollar bills on a desk transforming into a huge tower of cash, dramatic warm light, dark background, film grain, vertical composition, no people, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic messy college dorm room at night with a laptop glowing on a desk, posters without text, pizza box, no people, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic sunny Palo Alto street in summer with palm trees and low office buildings, film grain, vertical composition, no people, no readable text, no signs"},
+  {"prompt": "Cinematic photo-realistic university campus lawn with students seen from far behind walking to class, autumn light, film grain, vertical composition, no faces, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic close-up of a hand signing a paper check with a fountain pen on a wooden desk, warm light, film grain, vertical composition, no faces, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic stock exchange trading floor with confetti falling and glowing screens, blurred crowd seen from behind, film grain, vertical composition, no faces, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic open vault filled with stacked gold bars and cash, dramatic spotlight, film grain, vertical composition, no people, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic smartphone on a dark table showing a glowing blue social feed with blurred photos, film grain, vertical composition, no faces, no readable text, no logos"}
+ ],
+ "lines": [
+  {"text": "Five hundred thousand dollars turned into over one billion.", "img": 0, "sfx": "impact"},
+  {"text": "It went to a website built in a college dorm. Which one?", "img": 1, "sfx": "none"},
+  {"text": "Summer, two thousand four. A tech investor meets a twenty-year-old founder.", "img": 2, "sfx": "none"},
+  {"text": "His site is used mostly by college students.", "img": 3, "sfx": "none"},
+  {"text": "The investor puts in five hundred thousand dollars for about ten percent.", "img": 4, "sfx": "tick"},
+  {"text": "Eight years later, the company goes public.", "img": 5, "sfx": "riser"},
+  {"text": "He sells most of his shares for over one billion dollars.", "img": 6, "sfx": "impact"},
+  {"text": "The website? Facebook.", "img": 7, "sfx": "none"},
+  {"text": "Five hundred thousand dollars in, one billion out.", "img": 0, "sfx": "tick"},
+  {"text": "Follow for more fortunes made and lost.", "img": 0, "sfx": "none"}
+ ]
+}
