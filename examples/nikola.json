@@ -1,0 +1,32 @@
+{
+ "slug": "nikola",
+ "title": "A $30 Billion Truck That Couldn't Drive #shorts",
+ "description": "In twenty twenty, hydrogen truck maker Nikola briefly passed Ford in market value, around thirty billion dollars. A short seller's report then revealed that a promotional video showed a truck without a working drivetrain rolling down a hill. The founder was later convicted of fraud and the company went bankrupt.\nFollow for more fortunes made and lost.",
+ "hashtags": ["finance", "money", "stocks", "fraud", "business", "trucks"],
+ "hook_text": "$30 BILLION TRUCK\nTHAT COULDN'T DRIVE",
+ "highlight_words": ["THIRTY BILLION DOLLAR", "MORE THAN FORD", "ROLLED DOWN", "GRAVITY"],
+ "first_comment": "Fraud, or just marketing gone too far? 👇",
+ "images": [
+  {"prompt": "Cinematic photo-realistic sleek futuristic semi truck cab parked alone on an empty desert highway at dusk, dramatic sky, film grain, vertical composition, no people, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic film camera on a tripod at the side of a desert road at sunrise, blurred truck in the distance, film grain, vertical composition, no people, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic glowing blue hydrogen fuel tanks and pipes in a clean modern factory, cold light, film grain, vertical composition, no people, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic large dark screen with a green stock chart line shooting straight up, blurred trading floor behind, film grain, vertical composition, no numbers, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic futuristic semi truck speeding down a long desert highway with motion blur, golden hour, film grain, vertical composition, no people, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic dark office at night with a desk lamp over stacks of research papers and a magnifying glass, film grain, vertical composition, no people, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic semi truck rolling down a long steep empty hill road in the desert seen from far away, low sun, film grain, vertical composition, no people, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic abandoned truck factory with a dusty unfinished truck cab under a single light, empty and dark, film grain, vertical composition, no people, no readable text, no logos"}
+ ],
+ "lines": [
+  {"text": "A thirty billion dollar truck company had a truck that couldn't drive.", "img": 0, "sfx": "impact"},
+  {"text": "So how did they film it driving?", "img": 1, "sfx": "none"},
+  {"text": "Twenty twenty. Nikola promises hydrogen trucks with zero emissions.", "img": 2, "sfx": "none"},
+  {"text": "Its stock explodes. For a moment, it's worth more than Ford.", "img": 3, "sfx": "riser"},
+  {"text": "The proof? A video of its truck cruising down a highway.", "img": 4, "sfx": "none"},
+  {"text": "Then short sellers start digging.", "img": 5, "sfx": "tick"},
+  {"text": "The truck had no working engine. It was towed up a hill and rolled down.", "img": 6, "sfx": "impact"},
+  {"text": "The founder is convicted of fraud, and the company goes bankrupt.", "img": 7, "sfx": "none"},
+  {"text": "The answer was gravity.", "img": 1, "sfx": "none"},
+  {"text": "Thirty billion dollars, rolling downhill.", "img": 0, "sfx": "tick"},
+  {"text": "Follow for more fortunes made and lost.", "img": 0, "sfx": "none"}
+ ]
+}

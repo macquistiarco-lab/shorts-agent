@@ -50,3 +50,4 @@
 - 2026-12-11 | selbee_lottery | A Retired Couple Beat the Lottery for $26 Million (programmato 12/12 18:00) | rise
 - 2026-12-11 | newton_south_sea | The Smartest Man Alive Lost a Fortune on One Stock (programmato 13/12 14:00) | fall
 - 2026-12-12 | winklevoss_bitcoin | $11 Million Became $1 Billion (programmato 13/12 18:00) | rise
+- 2026-12-12 | nikola | A $30 Billion Truck That Couldn't Drive (programmato 14/12 14:00) | fall
