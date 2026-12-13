@@ -1,0 +1,32 @@
+{
+ "slug": "hotmail",
+ "title": "Free Email Sold for $400 Million #shorts",
+ "description": "Hotmail launched on July fourth, nineteen ninety-six, as free email you could open from any web browser. Every message carried an invitation to sign up, and in about eighteen months it reached roughly eight million users. Microsoft bought it in late nineteen ninety-seven for around four hundred million dollars.\nFollow for more fortunes made and lost.",
+ "hashtags": ["finance", "money", "startup", "business", "tech", "internet"],
+ "hook_text": "FREE EMAIL\n= $400 MILLION",
+ "highlight_words": ["FOUR HUNDRED MILLION", "FOR FREE", "EIGHT MILLION USERS", "HOTMAIL"],
+ "first_comment": "Did they sell too early? 👇",
+ "images": [
+  {"prompt": "Cinematic photo-realistic old nineteen nineties beige computer monitor glowing on a desk next to a huge stack of cash, dark office, film grain, vertical composition, no people, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic padlock and chain on an old computer keyboard in a nineteen nineties office cubicle, cold fluorescent light, film grain, vertical composition, no people, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic nineteen nineties Silicon Valley office cubicles at night with beige computers and coffee cups, film grain, vertical composition, no people, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic close-up of an old CRT monitor showing a blurry blue web page with an envelope icon, dark room, film grain, vertical composition, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic fireworks bursting over a dark suburban sky on the fourth of July, film grain, vertical composition, no people, no readable text"},
+  {"prompt": "Cinematic photo-realistic hundreds of paper envelopes flying out of an old computer screen into a dark room, magical light, film grain, vertical composition, no people, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic map of the world at night glowing with thousands of tiny connected lights, film grain, vertical composition, no readable text, no labels"},
+  {"prompt": "Cinematic photo-realistic glass corporate campus building at dusk with a signed contract on a table in the foreground, film grain, vertical composition, no people, no readable text, no logos"}
+ ],
+ "lines": [
+  {"text": "Free email sold for four hundred million dollars.", "img": 0, "sfx": "impact"},
+  {"text": "And it started because work blocked personal email. How?", "img": 1, "sfx": "none"},
+  {"text": "Nineteen ninety-six. Two engineers can't check personal email at work.", "img": 2, "sfx": "none"},
+  {"text": "So they build email you open in any web browser. For free.", "img": 3, "sfx": "tick"},
+  {"text": "It launches on July fourth. Independence Day.", "img": 4, "sfx": "none"},
+  {"text": "Every message ends with a line inviting people to sign up.", "img": 5, "sfx": "riser"},
+  {"text": "In eighteen months, it reaches about eight million users.", "img": 6, "sfx": "none"},
+  {"text": "Microsoft buys it for around four hundred million dollars.", "img": 7, "sfx": "impact"},
+  {"text": "The name? Hotmail.", "img": 3, "sfx": "none"},
+  {"text": "Four hundred million dollars, for free email.", "img": 0, "sfx": "tick"},
+  {"text": "Follow for more fortunes made and lost.", "img": 0, "sfx": "none"}
+ ]
+}
