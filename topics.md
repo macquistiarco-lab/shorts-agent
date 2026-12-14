@@ -54,3 +54,4 @@
 - 2026-12-13 | hotmail | Free Email Sold for $400 Million (programmato 14/12 18:00) | rise
 - 2026-12-13 | aol_time_warner | $99 Billion Lost in One Year (programmato 15/12 14:00) | fall
 - 2026-12-14 | netscape_ipo | No Profits. $3 Billion in One Day. (programmato 15/12 18:00) | rise
+- 2026-12-14 | fyre_festival | $12,000 Tickets. A Cheese Sandwich. (programmato 16/12 14:00) | fall

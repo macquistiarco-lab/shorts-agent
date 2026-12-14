@@ -1,0 +1,31 @@
+{
+ "slug": "fyre_festival",
+ "title": "$12,000 Tickets. A Cheese Sandwich. #shorts",
+ "description": "In April twenty seventeen, Fyre Festival promised a luxury party in the Bahamas, with tickets and packages costing up to twelve thousand dollars and more. Guests found disaster-relief tents and the now famous cheese sandwich. The event was cancelled on day one, investors lost about twenty-six million dollars, and the founder was sentenced to six years in prison.\nFollow for more fortunes made and lost.",
+ "hashtags": ["finance", "money", "scam", "fraud", "business", "festival"],
+ "hook_text": "$12,000 TICKET\n= CHEESE SANDWICH",
+ "highlight_words": ["TWELVE THOUSAND DOLLARS", "CHEESE SANDWICH", "TWENTY-SIX MILLION", "SIX YEARS"],
+ "first_comment": "Who's more to blame: the founder or the influencers? 👇",
+ "images": [
+  {"prompt": "Cinematic photo-realistic luxury beach party at sunset with turquoise water, empty white cabanas and a yacht, film grain, vertical composition, no people, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic sad cheese sandwich with two slices of plain cheese and a small salad in a white foam takeout box on a plastic table, harsh daylight, film grain, vertical composition, no people, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic aerial view of a small tropical island in the Bahamas with white sand and clear water, film grain, vertical composition, no people, no readable text"},
+  {"prompt": "Cinematic photo-realistic smartphone on a beach towel showing a grid of plain bright orange square tiles, sunlight, film grain, vertical composition, no people, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic empty half-built construction site on a beach with scattered wooden pallets and a crane, cloudy sky, film grain, vertical composition, no people, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic rows of white disaster-relief tents on a gravel lot at dusk with wet mattresses outside, film grain, vertical composition, no people, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic abandoned festival stage frame on a beach at night under rain, cables on the sand, film grain, vertical composition, no people, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic courthouse steps on a grey rainy day with a closed door, film grain, vertical composition, no people, no readable text, no logos"}
+ ],
+ "lines": [
+  {"text": "A luxury festival sold tickets for up to twelve thousand dollars.", "img": 0, "sfx": "impact"},
+  {"text": "Guests got a cheese sandwich in a foam box. How?", "img": 1, "sfx": "none"},
+  {"text": "Twenty seventeen. Supermodels promote a party on a private island in the Bahamas.", "img": 2, "sfx": "none"},
+  {"text": "Orange tiles flood Instagram. Tickets sell out fast.", "img": 3, "sfx": "tick"},
+  {"text": "But there are no villas, no stages, almost nothing built.", "img": 4, "sfx": "none"},
+  {"text": "Guests land to find disaster-relief tents and rain-soaked mattresses.", "img": 5, "sfx": "riser"},
+  {"text": "The festival is cancelled on day one.", "img": 6, "sfx": "impact"},
+  {"text": "Investors lose about twenty-six million dollars. The founder gets six years in prison.", "img": 7, "sfx": "none"},
+  {"text": "Twelve thousand dollars, for a cheese sandwich.", "img": 1, "sfx": "tick"},
+  {"text": "Follow for more fortunes made and lost.", "img": 0, "sfx": "none"}
+ ]
+}
