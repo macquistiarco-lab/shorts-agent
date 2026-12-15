@@ -56,3 +56,4 @@
 - 2026-12-14 | netscape_ipo | No Profits. $3 Billion in One Day. (programmato 15/12 18:00) | rise
 - 2026-12-14 | fyre_festival | $12,000 Tickets. A Cheese Sandwich. (programmato 16/12 14:00) | fall
 - 2026-12-15 | beanie_babies | A Bag of Beans Made $700 Million in One Year (programmato 16/12 18:00) | rise
+- 2026-12-15 | dieselgate | Hidden Code Cost Volkswagen $30 Billion (programmato 17/12 14:00) | fall
