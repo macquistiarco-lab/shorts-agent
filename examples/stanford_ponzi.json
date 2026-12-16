@@ -1,0 +1,32 @@
+{
+ "slug": "stanford_ponzi",
+ "title": "$7 Billion in Deposits That Didn't Exist #shorts",
+ "description": "Allen Stanford's bank in Antigua sold about seven billion dollars of certificates of deposit promising steady, above-market returns. In two thousand eight he landed twenty million dollars in cash on a cricket field. In two thousand nine regulators charged him with running a Ponzi scheme; more than one point six billion had gone to undisclosed loans to himself. He was sentenced to one hundred ten years in prison.\nFollow for more fortunes made and lost.",
+ "hashtags": ["finance", "money", "fraud", "ponzi", "truecrime", "history"],
+ "hook_text": "$7 BILLION\nTHAT WASN'T THERE",
+ "highlight_words": ["SEVEN BILLION", "PONZI", "TWENTY MILLION", "ONE HUNDRED TEN YEARS"],
+ "first_comment": "Would you have trusted a bank paying that much? 👇",
+ "images": [
+  {"prompt": "Cinematic photo-realistic empty bank vault with open steel door and bare shelves, a few loose banknotes on the floor, dramatic cold light, film grain, vertical composition, no people, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic dark room with an empty open safe and a single swinging ceiling lamp, mysterious mood, film grain, vertical composition, no people, no readable text"},
+  {"prompt": "Cinematic photo-realistic elegant white colonial style bank building on a tropical Caribbean island with palm trees and turquoise sea, bright sun, film grain, vertical composition, no people, no readable text, no signs, no logos"},
+  {"prompt": "Cinematic photo-realistic glossy brochure-style rising line chart printed on paper on a marble desk next to a fountain pen, warm light, film grain, vertical composition, no people, no readable text, no numbers"},
+  {"prompt": "Cinematic photo-realistic clear transparent box filled with stacks of hundred dollar bills on green grass of a sports field, helicopter in the background, golden hour, film grain, vertical composition, no people, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic federal agents seen from behind carrying cardboard evidence boxes out of a glass office lobby at night, film grain, vertical composition, no faces visible, no readable text, no logos"},
+  {"prompt": "Cinematic photo-realistic chain of dominoes made of stacked banknotes toppling over on a dark table, dramatic light, film grain, vertical composition, no people, no readable text"},
+  {"prompt": "Cinematic photo-realistic private jet on a tarmac at sunset next to a luxury yacht in a marina, opulent mood, film grain, vertical composition, no people, no readable text, no logos"}
+ ],
+ "lines": [
+  {"text": "A Texas billionaire sold seven billion dollars of bank deposits that didn't exist.", "img": 0, "sfx": "impact"},
+  {"text": "So where did all the money go?", "img": 1, "sfx": "none"},
+  {"text": "His island bank promises returns far above any normal bank, year after year.", "img": 2, "sfx": "none"},
+  {"text": "Steady. Safe. Too good to question.", "img": 3, "sfx": "tick"},
+  {"text": "He lands twenty million in cash on a cricket field, just to show off.", "img": 4, "sfx": "riser"},
+  {"text": "Two thousand nine. Regulators finally look inside.", "img": 5, "sfx": "impact"},
+  {"text": "It's a Ponzi scheme. New money pays old investors.", "img": 6, "sfx": "none"},
+  {"text": "Over one point six billion went to secret loans to himself.", "img": 7, "sfx": "none"},
+  {"text": "He gets one hundred ten years in prison.", "img": 5, "sfx": "impact"},
+  {"text": "Seven billion dollars, and most of it was never there.", "img": 0, "sfx": "tick"},
+  {"text": "Follow for more fortunes made and lost.", "img": 0, "sfx": "none"}
+ ]
+}

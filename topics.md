@@ -58,3 +58,4 @@
 - 2026-12-15 | beanie_babies | A Bag of Beans Made $700 Million in One Year (programmato 16/12 18:00) | rise
 - 2026-12-15 | dieselgate | Hidden Code Cost Volkswagen $30 Billion (programmato 17/12 14:00) | fall
 - 2026-12-16 | burry_big_short | He Bet Against Housing and Made $700 Million (programmato 17/12 18:00) | rise
+- 2026-12-16 | stanford_ponzi | $7 Billion in Deposits That Didn't Exist (programmato 18/12 14:00) | fall
